@@ -40,6 +40,10 @@ namespace Yuta.FactoryOps.Infrastructure.Migrations
                     b.Property<DateTime>("DataCadastro")
                         .HasColumnType("timestamp with time zone");
 
+                    b.Property<string>("Nome")
+                        .IsRequired()
+                        .HasColumnType("text");
+
                     b.Property<string>("RazaoSocial")
                         .IsRequired()
                         .HasColumnType("text");
@@ -85,6 +89,9 @@ namespace Yuta.FactoryOps.Infrastructure.Migrations
 
                     b.Property<string>("ProvedorAutenticacao")
                         .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<string>("ProviderKey")
                         .HasColumnType("text");
 
                     b.Property<string>("Role")
